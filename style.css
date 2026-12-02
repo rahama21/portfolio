@@ -9,8 +9,10 @@
 body {
   background: var(--bg);
   color: var(--body);
+  font-family: 'Inter', sans-serif;
 }
 
 h1 {
   color: var(--text);
+  font-family: 'Space Grotesk', sans-serif;
 }
