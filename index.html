@@ -38,7 +38,11 @@
     <span>Playwright</span>
     <span>Concurrency</span>
   </div>
-  <p>Two users packed the same order at the same time. Stock was reduced twice and two packs were created for one unit. The problem showed up later, when a downstream inventory step failed because the good quantity was zero. Only one pack should exist, and the second user should get a validation message. I found it by hand, then wrote a Playwright test for it.</p>
+  <p>Two users packed the same order at the same time. Stock was reduced twice, and two packs were created for one unit. The issue appeared later when a downstream inventory step failed because the good quantity was zero.
+
+Only one pack should be created. The second user should receive a validation message.
+
+I identified the issue through manual testing and then wrote a Playwright test to reproduce it.</p>
    </article>
         <article>
           <h3>Pack and cancel at the same time</h3>
@@ -47,7 +51,9 @@
             <span>Concurrency</span>
             <span>Data consistency</span>
           </div>
-          <p>I was in the inventory portal, ready to submit the pack for an order. The same order was ready to be cancelled from the customer side. Both actions were submitted at the same moment. The customer side showed the order as cancelled, but inventory still had a pack created for it. The two sides should agree about the order. I found it by hand.</p>
+          <p>I was in the inventory portal, ready to submit the pack for an order. The same order was ready to be cancelled from the customer side. Both actions were submitted at the same moment. The customer side showed the order as cancelled, but inventory still had a pack created for it.
+
+The issue revealed inconsistent order states between the customer and inventory systems, creating a risk of incorrect inventory allocation.</p>
         </article>
 
       </section>
