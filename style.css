@@ -61,3 +61,79 @@ article:hover {
 article p:last-child {
   margin-bottom: 0;
 }
+
+footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+body {
+  background: radial-gradient(circle at 50% 0%, rgba(168, 80, 119, 0.25), transparent 50%) no-repeat, var(--bg);
+}
+
+.hero {
+  text-align: center;
+  padding: 48px 0 32px;
+}
+
+.pill {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: var(--accent-text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 14px;
+  margin: 0;
+}
+
+.role {
+  font-size: 1.25rem;
+  color: var(--text);
+  margin: 0 0 16px;
+}
+
+.name-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  margin: 16px 0 0;
+}
+
+.name-row h1 {
+  font-size: clamp(2.5rem, 9vw, 4.5rem);
+  line-height: 1.05;
+  margin: 0;
+}
+
+.name-row .last {
+  background: linear-gradient(90deg, var(--text), var(--accent-text));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bugsy {
+  width: clamp(80px, 18vw, 130px);
+  height: auto;
+}
+
+.bubble {
+  display: inline-block;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 999px;
+  padding: 6px 14px;
+  margin: 8px 0 0;
+}
+
+@media (max-width: 600px) {
+  .bugsy {
+    order: -1;
+    width: 96px;
+    margin: 0 calc(50% - 48px);
+  }
+}

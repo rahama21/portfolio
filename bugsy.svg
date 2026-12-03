@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Bugsy, a small robot with a beetle shell on its antenna">
+  <style>
+    .float { animation: float 3.2s ease-in-out infinite; }
+    .eye { transform-box: fill-box; transform-origin: center; animation: blink 4.5s infinite; }
+    .antenna { transform-box: view-box; transform-origin: 100px 44px; animation: wiggle 3.2s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+    @keyframes wiggle { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+    @media (prefers-reduced-motion: reduce) { .float, .eye, .antenna { animation: none; } }
+  </style>
+  <g class="float">
+    <!-- antenna with beetle shell -->
+    <g class="antenna">
+      <line x1="100" y1="44" x2="100" y2="22" stroke="#4A4A52" stroke-width="5" stroke-linecap="round"/>
+      <path d="M84 24 A16 15 0 0 1 116 24 Z" fill="#A85077"/>
+      <line x1="100" y1="9" x2="100" y2="24" stroke="#171719" stroke-width="2.5"/>
+      <circle cx="92" cy="18" r="2.4" fill="#171719"/>
+      <circle cx="108" cy="18" r="2.4" fill="#171719"/>
+    </g>
+    <!-- side bolts -->
+    <rect x="18" y="88" width="14" height="32" rx="7" fill="#3A3A42"/>
+    <rect x="168" y="88" width="14" height="32" rx="7" fill="#3A3A42"/>
+    <!-- head -->
+    <rect x="30" y="42" width="140" height="124" rx="38" fill="#2B2B31" stroke="#3A3A42" stroke-width="3"/>
+    <!-- screen -->
+    <rect x="48" y="60" width="104" height="88" rx="26" fill="#121214"/>
+    <!-- eyes -->
+    <ellipse class="eye" cx="78" cy="100" rx="13" ry="17" fill="#D4789F"/>
+    <ellipse class="eye" cx="122" cy="100" rx="13" ry="17" fill="#D4789F"/>
+    <circle cx="82" cy="92" r="4" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="126" cy="92" r="4" fill="#FFFFFF" opacity="0.9"/>
+    <!-- mouth -->
+    <path d="M91 130 Q100 137 109 130" fill="none" stroke="#D4789F" stroke-width="3" stroke-linecap="round"/>
+    <!-- dotted mark on one cheek -->
+    <circle cx="134" cy="124" r="2.2" fill="#A85077"/>
+    <circle cx="141" cy="128" r="2.2" fill="#A85077"/>
+    <circle cx="137" cy="134" r="2.2" fill="#A85077"/>
+  </g>
+</svg>
