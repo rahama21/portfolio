@@ -4,6 +4,8 @@
   --accent-text: #D4789F;
   --text: #FFFFFF;
   --body: #C4C4C8;
+  --card: #1F1F23;
+ --border: #2E2E33;
 }
 
 body {
@@ -15,8 +17,7 @@ body {
  padding: 48px 24px;
  line-height: 1.6;
 }
-
-h1 {
+h1, h2, h3 {
   color: var(--text);
   font-family: 'Space Grotesk', sans-serif;
 }
@@ -25,4 +26,38 @@ a {
 }
 nav a {
   margin-right: 16px;
+}
+article {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 20px;
+}
+
+article h3 {
+  margin-top: 0;
+}
+
+article:hover {
+  border-color: var(--accent);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.tags span {
+  font-size: 0.8rem;
+  color: var(--accent-text);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+
+article p:last-child {
+  margin-bottom: 0;
 }
